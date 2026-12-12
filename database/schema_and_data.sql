@@ -10,6 +10,10 @@ GO
 USE ClinicDB;
 GO
 
+-- Disable identity cache so IDs do not jump by 1000 after restarts
+ALTER DATABASE SCOPED CONFIGURATION SET IDENTITY_CACHE = OFF;
+GO
+
 -- Drop existing tables in FK order
 IF OBJECT_ID(N'dbo.Appointments', N'U') IS NOT NULL
     DROP TABLE dbo.Appointments;
