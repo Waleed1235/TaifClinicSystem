@@ -66,7 +66,7 @@ namespace TaifClinicSystem.Data
                        OR a.Phone LIKE N'%' + @Keyword + N'%'
                        OR d.DoctorName LIKE N'%' + @Keyword + N'%'
                        OR d.Specialty LIKE N'%' + @Keyword + N'%')
-                ORDER BY a.AppointmentDate DESC, a.AppointmentID DESC";
+                ORDER BY a.AppointmentID ASC";
 
             try
             {

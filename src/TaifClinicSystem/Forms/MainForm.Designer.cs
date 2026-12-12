@@ -60,7 +60,7 @@ namespace TaifClinicSystem.Forms
             this.BackColor = Color.FromArgb(244, 247, 250);
             this.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
             this.RightToLeft = RightToLeft.Yes;
-            this.RightToLeftLayout = true;
+            this.RightToLeftLayout = false;
 
             // Header bar
             pnlHeader = new Panel
@@ -373,7 +373,7 @@ namespace TaifClinicSystem.Forms
             {
                 Text = text,
                 Dock = DockStyle.Fill,
-                TextAlign = ContentAlignment.MiddleLeft,
+                TextAlign = ContentAlignment.MiddleRight,
                 ForeColor = Color.FromArgb(51, 65, 85),
                 Font = new Font("Segoe UI", 9.5F, FontStyle.Bold)
             };

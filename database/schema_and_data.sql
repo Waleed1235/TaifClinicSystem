@@ -71,5 +71,5 @@ SELECT
     a.Status
 FROM Appointments a
 INNER JOIN Doctors d ON a.DoctorID = d.DoctorID
-ORDER BY a.AppointmentDate, a.AppointmentID;
+ORDER BY a.AppointmentID ASC;
 GO
